@@ -1,0 +1,26 @@
+# 用户生成的推演报告（不应被提交到仓库）
+life-report-*.md
+life-dashboard-*.html
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.bak
+~$*
+
+# Python (如未来有脚本)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node (如未来有可视化构建)
+node_modules/
+dist/

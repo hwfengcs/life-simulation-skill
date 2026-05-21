@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>人生推演仪表盘 — 示例占位</title>
+<style>
+  body {
+    font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
+    background: #0f1419;
+    color: #d4d4d8;
+    margin: 0;
+    padding: 60px 40px;
+    line-height: 1.7;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { color: #60a5fa; font-weight: 600; }
+  code {
+    background: #1e293b;
+    padding: 2px 8px;
+    border-radius: 4px;
+    color: #93c5fd;
+    font-family: "JetBrains Mono", Consolas, monospace;
+  }
+  .note {
+    background: #1e293b;
+    border-left: 3px solid #60a5fa;
+    padding: 16px 20px;
+    margin: 24px 0;
+    border-radius: 4px;
+  }
+  ul { padding-left: 24px; }
+  li { margin: 8px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>人生推演仪表盘 — 占位示例</h1>
+
+  <p>这是一个 <strong>占位文件</strong>。Skill 在运行时会调用 <code>frontend-design</code> 生成真正的交互式仪表盘，包括：</p>
+
+  <ul>
+    <li><strong>人生坐标卡片</strong> — 当前年龄、阶段、城市、核心诉求</li>
+    <li><strong>财务增长曲线</strong> — 乐观 / 中性 / 悲观三条十年曲线</li>
+    <li><strong>定居城市候选雷达图</strong> — 5 维度对比 2–3 个候选城市</li>
+    <li><strong>未来 3 年决策时间线</strong> — 横向时间轴标注关键决策点</li>
+  </ul>
+
+  <div class="note">
+    实际仪表盘的设计需求详见仓库根目录的
+    <code>templates/dashboard-prompt.md</code>。
+    当 <code>frontend-design</code> skill 不可用时，Skill 会自动降级为 Markdown 报告内的 ASCII 时间线和表格。
+  </div>
+
+  <p style="color: #71717a; font-size: 14px; margin-top: 48px;">
+    本占位文件不包含任何个人信息，仅说明仪表盘的预期效果。
+  </p>
+</div>
+</body>
+</html>
